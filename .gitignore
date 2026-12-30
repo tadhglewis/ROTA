@@ -7,3 +7,8 @@
 [Aa]ndroid/
 [Ee]xport/*/
 [Ee]xport/_mac*
+
+# Web build (tools/build.py)
+.engine/
+dist/
+__pycache__/
