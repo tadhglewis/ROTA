@@ -186,7 +186,6 @@ material = SubResource( 18 )
 amount = 1100
 lifetime = 30.0
 preprocess = 30.0
-fixed_fps = 1
 visibility_rect = Rect2( -3000, -3000, 6000, 6000 )
 process_material = SubResource( 20 )
 texture = ExtResource( 8 )
