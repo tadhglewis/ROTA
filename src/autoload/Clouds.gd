@@ -78,9 +78,6 @@ func _ready():
 	
 	set_sky_pal()
 	
-	# The first frame works out where the stars are after 30 seconds. At the usual 30 steps a second that is 900 steps at once, which seems to lock up the graphics of an iPhone. So the scene has 1 step a second until that frame is drawn.
-	VisualServer.connect("frame_post_draw", starfield, "set_fixed_fps", [0], CONNECT_ONESHOT)
-	
 	hide.visible = false
 	particles.emitting = false
 	particles.visible = false
